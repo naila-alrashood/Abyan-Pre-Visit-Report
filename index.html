@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abyan Capital - Pre-Visit Report</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .card-shadow { box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Top Navigation / Header -->
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="bg-green-600 text-white p-2 rounded-lg">
+                    <i class="fa-solid fa-chart-pie"></i>
+                </div>
+                <h1 class="text-xl font-bold text-gray-900 tracking-tight">Abyan Capital <span class="text-gray-400 font-normal">| Investor Briefing</span></h1>
+            </div>
+            <div class="text-sm text-gray-500">
+                <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs font-semibold">Active Portfolio</span>
+                <span class="ml-2">Dec 2025</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+        <!-- Company Overview -->
+        <section class="mb-12">
+            <div class="bg-white rounded-xl card-shadow p-6 border-l-4 border-green-500">
+                <h2 class="text-2xl font-bold mb-4">Company Overview</h2>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    <strong>Abyan Capital</strong> is a leading Saudi fintech operating a digital wealth-management platform.
+                    Headquartered in Riyadh and licensed by the CMA, the company was established to democratize access to investment through Shariah-compliant robo-advisory services.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4 text-sm">
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <span class="block text-gray-400 text-xs uppercase tracking-wide">Founded</span>
+                        <span class="font-semibold">June 2021</span>
+                    </div>
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <span class="block text-gray-400 text-xs uppercase tracking-wide">License</span>
+                        <span class="font-semibold">CMA Robo-Advisory & Dealing</span>
+                    </div>
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <span class="block text-gray-400 text-xs uppercase tracking-wide">Headquarters</span>
+                        <span class="font-semibold">Riyadh, KSA</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Suite -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 flex items-center">
+                <i class="fa-solid fa-layer-group text-green-600 mr-3"></i> Product Suite
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Product Cards -->
+                <div class="bg-white p-6 rounded-xl card-shadow flex items-center gap-4 hover:border-green-500 border border-transparent transition-colors">
+                    <div class="bg-blue-100 text-blue-600 p-3 rounded-full h-12 w-12 flex items-center justify-center">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <span class="font-semibold text-lg">Robo-Advisory Portfolios</span>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl card-shadow flex items-center gap-4 hover:border-green-500 border border-transparent transition-colors">
+                    <div class="bg-purple-100 text-purple-600 p-3 rounded-full h-12 w-12 flex items-center justify-center">
+                        <i class="fa-solid fa-child-reaching"></i>
+                    </div>
+                    <span class="font-semibold text-lg">Children’s Portfolios</span>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl card-shadow flex items-center gap-4 hover:border-green-500 border border-transparent transition-colors">
+                    <div class="bg-green-100 text-green-600 p-3 rounded-full h-12 w-12 flex items-center justify-center">
+                        <i class="fa-solid fa-sack-dollar"></i>
+                    </div>
+                    <span class="font-semibold text-lg">High-Yield Savings</span>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl card-shadow flex items-center gap-4 hover:border-green-500 border border-transparent transition-colors">
+                    <div class="bg-indigo-100 text-indigo-600 p-3 rounded-full h-12 w-12 flex items-center justify-center">
+                        <i class="fa-solid fa-arrow-trend-up"></i>
+                    </div>
+                    <span class="font-semibold text-lg">Self-Directed Trading</span>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl card-shadow flex items-center gap-4 hover:border-green-500 border border-transparent transition-colors">
+                    <div class="bg-yellow-100 text-yellow-600 p-3 rounded-full h-12 w-12 flex items-center justify-center">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <span class="font-semibold text-lg">B2B Cash Management (Beta)</span>
+                </div>
+                 <div class="bg-white p-6 rounded-xl card-shadow flex items-center gap-4 hover:border-green-500 border border-transparent transition-colors">
+                    <div class="bg-red-100 text-red-600 p-3 rounded-full h-12 w-12 flex items-center justify-center">
+                        <i class="fa-solid fa-shield-heart"></i>
+                    </div>
+                    <span class="font-semibold text-lg">Life Insurance (Beta)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Operating Metrics & Visuals -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 flex items-center">
+                <i class="fa-solid fa-chart-simple text-green-600 mr-3"></i> Key Operating Metrics (2025)
+            </h2>
+            
+            <!-- Metric Cards -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                <div class="bg-white p-5 rounded-xl card-shadow text-center">
+                    <p class="text-gray-500 text-sm mb-1">AUM</p>
+                    <p class="text-2xl font-bold text-gray-900">~1.2 B <span class="text-sm font-normal text-gray-400">SAR</span></p>
+                </div>
+                <div class="bg-white p-5 rounded-xl card-shadow text-center">
+                    <p class="text-gray-500 text-sm mb-1">Total Users</p>
+                    <p class="text-2xl font-bold text-gray-900">593k</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl card-shadow text-center">
+                    <p class="text-gray-500 text-sm mb-1">Active Portfolios</p>
+                    <p class="text-2xl font-bold text-gray-900">219k</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl card-shadow text-center">
+                    <p class="text-gray-500 text-sm mb-1">Cumulative Deposits</p>
+                    <p class="text-2xl font-bold text-gray-900">2.59 B <span class="text-sm font-normal text-gray-400">SAR</span></p>
+                </div>
+            </div>
+
+            <!-- Charts Row -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Financial Flow Chart -->
+                <div class="bg-white p-6 rounded-xl card-shadow">
+                    <h3 class="text-lg font-semibold mb-4 text-gray-700">Financial Flows</h3>
+                    <div class="h-64">
+                        <canvas id="financeChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Cap Table Chart -->
+                <div class="bg-white p-6 rounded-xl card-shadow">
+                    <h3 class="text-lg font-semibold mb-4 text-gray-700">Ownership Structure (Post-Series A)</h3>
+                    <div class="h-64 flex justify-center">
+                        <canvas id="capTableChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RZM Investment Snapshot -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 flex items-center">
+                <i class="fa-solid fa-coins text-green-600 mr-3"></i> RZM Investment Snapshot
+            </h2>
+            <div class="bg-white rounded-xl card-shadow overflow-hidden">
+                <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-gray-100">
+                    <div class="p-6 text-center">
+                        <p class="text-sm text-gray-500 uppercase tracking-wide">Total Invested</p>
+                        <p class="text-3xl font-bold text-green-600 mt-2">2.63 M <span class="text-lg text-gray-400">SAR</span></p>
+                        <p class="text-xs text-gray-400 mt-1">Initial: 1.6M | Follow-on: 1.03M</p>
+                    </div>
+                    <div class="p-6 text-center">
+                        <p class="text-sm text-gray-500 uppercase tracking-wide">Ownership Stake</p>
+                        <p class="text-3xl font-bold text-gray-800 mt-2">4.85%</p>
+                        <p class="text-xs text-gray-400 mt-1">290,921 Shares (Total Outst: 6M)</p>
+                    </div>
+                    <div class="p-6 text-center">
+                        <p class="text-sm text-gray-500 uppercase tracking-wide">RZM Stake Value</p>
+                        <p class="text-3xl font-bold text-gray-800 mt-2">~21.83 M <span class="text-lg text-gray-400">SAR</span></p>
+                        <p class="text-xs text-green-500 mt-1">Company Val: ~450M SAR</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strategic Objectives -->
+        <div class="mb-12">
+            <section class="bg-white p-6 rounded-xl card-shadow">
+                <h2 class="text-xl font-bold mb-4 text-gray-800">Strategic Objectives</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-center">
+                        <i class="fa-regular fa-calendar-check mr-3 text-green-500"></i>
+                        <span class="text-gray-600 font-semibold">Regular Engagement</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-gavel mt-1 mr-3 text-green-500"></i>
+                        <span class="text-gray-600"><strong>Regulatory:</strong> Check the status.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-money-bill-trend-up mt-1 mr-3 text-green-500"></i>
+                        <span class="text-gray-600"><strong>Fundraising:</strong> Ask about the status only.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-handshake mt-1 mr-3 text-green-500"></i>
+                        <span class="text-gray-600"><strong>B2B Support:</strong> Leverage network for Cash Product & Insurance distribution.</span>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- Conclusion -->
+        <section class="bg-green-50 p-6 rounded-xl border border-green-100 text-center">
+            <h2 class="text-xl font-bold text-green-900 mb-2">Conclusion & Visit Recommendation</h2>
+            <p class="text-green-800 mb-4 text-sm max-w-3xl mx-auto">
+                For the upcoming visit, the primary focus is to identify any areas where they require our assistance or support to accelerate their growth.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Chart.js Scripts -->
+    <script>
+        // --- Cap Table Chart ---
+        const ctxCap = document.getElementById('capTableChart').getContext('2d');
+        new Chart(ctxCap, {
+            type: 'doughnut',
+            data: {
+                // Manafa (31.86 - 5 = 26.86), STV (12.80 + 5 = 17.80)
+                labels: ['Manafa (26.9%)', 'Founders (28.2%)', 'STV (17.8%)', 'Wa\'ed (8.9%)', 'RZM (4.8%)', 'Treasury (9.9%)', 'Others (4%)'],
+                datasets: [{
+                    data: [26.86, 28.26, 17.80, 8.96, 4.85, 9.98, 4.0],
+                    backgroundColor: [
+                        '#1F2937', // Manafa
+                        '#10B981', // Founders
+                        '#3B82F6', // STV
+                        '#6366F1', // Wa'ed
+                        '#F59E0B', // RZM (Highlight)
+                        '#D1D5DB', // Treasury
+                        '#9CA3AF'  // Others
+                    ],
+                    borderWidth: 0,
+                    hoverOffset: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { position: 'right', labels: { usePointStyle: true, boxWidth: 6 } }
+                }
+            }
+        });
+
+        // --- Financial Flows Chart ---
+        const ctxFin = document.getElementById('financeChart').getContext('2d');
+        new Chart(ctxFin, {
+            type: 'bar',
+            data: {
+                labels: ['Cumulative Deposits', 'Cumulative Withdrawals', 'Net AUM'],
+                datasets: [{
+                    label: 'Amount (SAR Billions)',
+                    data: [2.592, 1.39, 1.2],
+                    backgroundColor: [
+                        '#3B82F6', // Blue
+                        '#EF4444', // Red
+                        '#10B981'  // Green
+                    ],
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: { 
+                        beginAtZero: true, 
+                        grid: { display: false },
+                        title: {
+                            display: true,
+                            text: 'Amount (Billions SAR)',
+                            font: { weight: 'bold' }
+                        }
+                    },
+                    x: { 
+                        grid: { display: false },
+                        title: {
+                            display: true,
+                            text: 'Financial Metrics',
+                            font: { weight: 'bold' }
+                        }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                return context.parsed.y + ' B SAR';
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
